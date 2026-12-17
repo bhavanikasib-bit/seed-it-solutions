@@ -4,24 +4,26 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-1%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **C**: 1 solution
+- **C**: 2 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-17 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | c | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (1 Problem)</b></summary>
+<summary><b>Level 1 (2 Problems)</b></summary>
 
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · c
+- [Q0.3 — Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) `Beginner` · c
 
 </details>
 
